@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>irana-apparels | Products</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1 class="logo">irana-apparels</h1>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html" class="active">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="cart">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    </nav>
+</header>
+
+<section class="products-section">
+
+    <h2>Our Products</h2>
+
+    <div class="product-grid">
+
+    <!-- PRODUCT 1 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="">
+        <h3>Black Oversized Hoodie</h3>
+        <p>Premium heavyweight oversized hoodie.</p>
+        <h4>$45</h4>
+        <button onclick="addToCart()">Add To Cart</button>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c" alt="">
+        <h3>Grey Minimal Sweatshirt</h3>
+        <p>Soft cotton streetwear sweatshirt.</p>
+        <h4>$40</h4>
+        <button onclick="addToCart()">Add To Cart</button>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f" alt="">
+        <h3>Baggy Sweatpants</h3>
+        <p>Relaxed fit premium sweatpants.</p>
+        <h4>$35</h4>
+        <button onclick="addToCart()">Add To Cart</button>
+    </div>
+
+    <!-- PRODUCT 4 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c" alt="">
+        <h3>Urban Street Hoodie</h3>
+        <p>Modern hoodie with clean urban
+    </div>
+    <!-- PRODUCT 5 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b" alt="">
+        <h3>Urban Street Hoodie</h3>
+        <p>Soft fleece hoodie with premium finish.</p>
+        <h4>$48</h4>
+        <button onclick="addToCart()">Add To Cart</button>
+    </div>
+
+    <!-- PRODUCT 6 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f" alt="">
+        <h3>Classic White Tee</h3>
+        <p>Essential oversized cotton t-shirt.</p>
+        <h4>$25</h4>
+        <button onclick="addToCart()">Add To Cart</button>
+    </div>
+
+    <!-- PRODUCT 7 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b" alt="">
+        <h3>Relaxed Fit Joggers</h3>
+        <p>Comfortable everyday street joggers.</p>
+        <h4>$38</h4>
+        <button onclick="addToCart()">Add To Cart</button>
+    </div>
+
+    <!-- PRODUCT 8 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1" alt="">
+        <h3>Vintage Brown Hoodie</h3>
+        <p>Trendy washed oversized hoodie.</p>
+        <h4>$52</h4>
+        <button onclick="addToCart()">Add To Cart</button>
+    </div>
+
+    <!-- PRODUCT 9 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1495385794356-15371f348c31" alt="">
+        <h3>Streetwear Cargo Joggers</h3>
+        <p>Baggy cargo joggers with side pockets.</p>
+        <h4>$55</h4>
+        <button onclick="addToCart()">Add To Cart</button>
+    </div>
+
+    <!-- PRODUCT 10 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9" alt="">
+        <h3>Oversized Cream Sweatshirt</h3>
+        <p>Luxury oversized premium sweatshirt.</p>
+        <h4>$42</h4>
+        <button onclick="addToCart()">Add To Cart</button>
+    </div>
+
+    <!-- PRODUCT 11 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b" alt="">
+        <h3>Minimal Black Joggers</h3>
+        <p>Perfect fit joggers with stretch fabric.</p>
+        <h4>$37</h4>
+        <button onclick="addToCart()">Add To Cart</button>
+    </div>
+
+    <!-- PRODUCT 12 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f" alt="">
+        <h3>Loose Fit Sweatpants</h3>
+        <p>Ultra-soft relaxed sweatpants.</p>
+        <h4>$39</h4>
+        <button onclick="addToCart()">Add To Cart</button>
+    </div>
+
+    <!-- PRODUCT 13 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c" alt="">
+        <h3>Urban Beige Pants</h3>
+        <p>Modern straight-fit casual pants.</p>
+        <h4>$49</h4>
+        <button onclick="addToCart()">Add To Cart</button>
+    </div>
+
+    <!-- PRODUCT 14 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b" alt="">
+        <h3>Premium Street Hoodie</h3>
+        <p>Heavyweight hoodie with modern cut.</p>
+        <h4>$58</h4>
+        <button onclick="addToCart()">Add To Cart</button>
+    </div>
+
+    <!-- PRODUCT 15 -->
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c" alt="">
+        <h3>Essential Grey Crewneck</h3>
+        <p>Classic minimalist crewneck sweatshirt.</p>
+        <h4>$41</h4>
+        <button onclick="addToCart()">Add To Cart</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 irana-apparels. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
